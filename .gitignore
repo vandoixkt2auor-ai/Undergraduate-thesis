@@ -1,0 +1,74 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# ===== 虚拟环境 =====
+venv/
+env/
+.venv/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+
+# ===== 数据 / 仿真原始与中间产物 =====
+sim_complex_*_data/
+sim_complex_300_train_data/
+sim_pcb_*_data/
+train_sim_complex_*_data/
+raw_real_data/
+
+# 中间 npy / png
+diff256_*_npy/
+diff256_*_png/
+mask256_*_npy/
+mask256_*_png/
+distribution_analysis/
+
+# ===== 模型权重 / 训练运行 =====
+runs_unet/
+ablation_results/
+ablation_results_old/
+final_predictions/
+summary/
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# ===== 大型二进制 =====
+*.out
+*.in
+*.npy
+*.npz
+*.mat
+
+# 但保留必要的小波形文件
+!my_waves.txt
+
+# 大图与调试图
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tif
+*.tiff
+
+# Excel / CSV (实验日志)
+*.xlsx
+*.xls
+
+# 日志
+*.log
+logs/

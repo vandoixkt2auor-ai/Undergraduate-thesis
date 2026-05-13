@@ -1,0 +1,19 @@
+# 基础科学计算库
+numpy>=1.21.0
+scipy>=1.7.0
+
+# 数据处理
+h5py>=3.1.0
+opencv-python>=4.5.0
+tqdm>=4.62.0
+
+# 深度学习框架 (PyTorch)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 可选：其他常用深度学习库
+# tensorflow>=2.10.0
+# keras>=2.10.0
+matplotlib>=3.5.0
+scikit-learn>=1.0.0
+pillow>=9.0.0
